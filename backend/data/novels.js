@@ -1,0 +1,58 @@
+const novels = [
+  {
+    id: 1,
+    title: "The Silent River",
+    category: "Fiction",
+    price: 14.99,
+    image: "https://example.com/images/the-silent-river.jpg",
+    rating: 4.5,
+    tag: "Trending",
+  },
+  {
+    id: 2,
+    title: "Moonlight Promises",
+    category: "Romance",
+    price: 12.5,
+    image: "https://example.com/images/moonlight-promises.jpg",
+    rating: 4.2,
+    tag: "New",
+  },
+  {
+    id: 3,
+    title: "Path of Faith",
+    category: "Religious",
+    price: 11.0,
+    image: "https://example.com/images/path-of-faith.jpg",
+    rating: 4.8,
+    tag: "Trending",
+  },
+  {
+    id: 4,
+    title: "Echoes of Tomorrow",
+    category: "Fiction",
+    price: 16.25,
+    image: "https://example.com/images/echoes-of-tomorrow.jpg",
+    rating: 4.1,
+    tag: "New",
+  },
+  {
+    id: 5,
+    title: "Letters to My Heart",
+    category: "Romance",
+    price: 13.75,
+    image: "https://example.com/images/letters-to-my-heart.jpg",
+    rating: 4.4,
+    tag: "Trending",
+  },
+  {
+    id: 6,
+    title: "Light in the Valley",
+    category: "Religious",
+    price: 10.5,
+    image: "https://example.com/images/light-in-the-valley.jpg",
+    rating: 4.7,
+    tag: "New",
+  },
+];
+
+module.exports = novels;
