@@ -9,9 +9,17 @@ const novelRoutes = require("./routes/novelRoutes");
 const bookRoutes = require("./routes/bookRoutes");
 
 const app = express();
-const PORT = 5000;
+const PORT = process.env.PORT || 5000;
 
-app.use(cors());
+const corsOrigins = process.env.CORS_ORIGIN
+  ? process.env.CORS_ORIGIN.split(",").map((origin) => origin.trim())
+  : "*";
+
+app.use(
+  cors({
+    origin: corsOrigins,
+  })
+);
 app.use(express.json());
 
 // Basic API request logger
@@ -39,5 +47,5 @@ app.use((err, req, res, next) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`Server running on http://localhost:${PORT}`);
+  console.log(`Server running on port ${PORT}`);
 });
